@@ -23,9 +23,7 @@ app.use("/app/test",(req,res)=>{
     res.send("Hello from /app/test ")
 })
 
-app.use("/app",(req,res)=>{
-    res.send("Hello from /app")
-})
+
 
 
 // It is called request handller
